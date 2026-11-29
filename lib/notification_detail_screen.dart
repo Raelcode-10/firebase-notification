@@ -8,12 +8,9 @@ class NotificationDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Pisahkan title & body dari data tambahan
     final extraData = Map<String, dynamic>.from(data)
       ..remove('title')
       ..remove('body');
-
-    // Cek apakah kategori bernilai 'promo' (Tugas Bab 12 No. 1)
     final bool isPromo = data['kategori']?.toString().toLowerCase() == 'promo';
 
     return Scaffold(
